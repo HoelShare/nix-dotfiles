@@ -30,7 +30,6 @@
       "mysql-client"
       "gum"
       "ffmpeg"
-      "rtk"
       "uv"
     ];
 
