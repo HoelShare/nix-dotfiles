@@ -51,6 +51,7 @@
       "slack"
       "claude"
       "discord"
+      "battle-net"
       "whatsapp"
       "visual-studio-code"
       "postman"
